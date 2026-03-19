@@ -1,3 +1,21 @@
+server:
+  port: 8080
+
 spring:
   application:
     name: shop
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/computer_shop
+    password: 12345
+    username: admin
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+    show-sql: true
